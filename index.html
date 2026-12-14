@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Flags of the World</title>
+    <meta name="description" content="An interactive world map where every country is filled with its flag." />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <svg id="map" role="img" aria-label="World map with countries filled by their flags"></svg>
+    <div id="controls">
+      <button id="zoom-in" aria-label="Zoom in">+</button>
+      <button id="zoom-out" aria-label="Zoom out">&minus;</button>
+      <button id="zoom-reset" aria-label="Reset view">&#8962;</button>
+    </div>
+    <div id="tooltip" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
